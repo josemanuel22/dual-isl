@@ -1,0 +1,48 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the associated AISTATS 2026 Spotlight paper."
+title: "dual-ISL"
+type: software
+repository-code: "https://github.com/josemanuel22/dual-isl"
+url: "https://github.com/josemanuel22/dual-isl"
+
+authors:
+  - family-names: "de Frutos"
+    given-names: "José Manuel"
+    orcid: "https://orcid.org/0009-0002-5251-0515"
+  - family-names: "Olmos"
+    given-names: "Pablo M."
+  - family-names: "Vázquez"
+    given-names: "Manuel A."
+  - family-names: "Míguez"
+    given-names: "Joaquín"
+
+abstract: >
+  Reference implementation of dual-ISL, a convex rank-based divergence for
+  neural implicit samplers that yields explicit Bernstein-polynomial density
+  approximations and extends to multivariate distributions through slicing.
+
+keywords:
+  - dual-ISL
+  - explicit density approximation
+  - neural implicit samplers
+  - Bernstein polynomials
+  - convex divergence
+  - likelihood-free learning
+  - sliced divergences
+
+preferred-citation:
+  type: conference-paper
+  title: "Explicit Density Approximation for Neural Implicit Samplers Using a Bernstein-Based Convex Divergence"
+  authors:
+    - family-names: "de Frutos"
+      given-names: "José Manuel"
+    - family-names: "Olmos"
+      given-names: "Pablo M."
+    - family-names: "Vázquez"
+      given-names: "Manuel A."
+    - family-names: "Míguez"
+      given-names: "Joaquín"
+  year: 2026
+  conference:
+    name: "29th International Conference on Artificial Intelligence and Statistics (AISTATS)"
+  url: "https://openreview.net/forum?id=CyQG7D7FwT"
