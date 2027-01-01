@@ -20,11 +20,22 @@ abstract: >
   Reference implementation of dual-ISL, a convex rank-based divergence for
   neural implicit samplers that yields explicit Bernstein-polynomial density
   approximations and extends to multivariate distributions through slicing.
+  The method operates in the same likelihood-free setting as GANs while avoiding
+  adversarial discriminator optimization.
 
 keywords:
   - dual-ISL
   - explicit density approximation
   - neural implicit samplers
+  - implicit generative models
+  - generative adversarial networks
+  - GANs
+  - GAN training
+  - adversarial training
+  - GAN alternatives
+  - discriminator-free generative modeling
+  - mode collapse
+  - training stability
   - Bernstein polynomials
   - convex divergence
   - likelihood-free learning
